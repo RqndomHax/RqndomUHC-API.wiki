@@ -15,6 +15,11 @@ public class SCatEyes implements RScenario {
     public void init(RGamePlayer gamePlayer) {
     }
 
+    @Override
+    public RValue getScenarioInfos() {
+        return this;
+    }
+
 }
 ```
 
