@@ -47,7 +47,7 @@ public class SCatEyes extends RValue implements RScenario {
 
 Then you can make your scenario, here is an example
 
-```
+```java
 public class SCatEyes extends RValue implements Listener, RScenario {
 
     final UHCAPI api;
