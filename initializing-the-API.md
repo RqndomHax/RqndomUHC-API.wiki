@@ -25,6 +25,7 @@ public class Main extends JavaPlugin {
             return;
         }
         api = uhcapi.getUHCAPI();    // We're saving the api for later use
+        super.onEnable();
     }
 
 }
