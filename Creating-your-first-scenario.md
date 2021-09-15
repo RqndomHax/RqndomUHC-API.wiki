@@ -18,7 +18,7 @@ public class SCatEyes implements RScenario {
 }
 ```
 
-Then you will have to make it extends from RValue to set an author, item and a name.
+Then you will have to make it extends from `RValue` to set an author, item and a name.
 
 ```java
 public class SCatEyes extends RValue implements RScenario {
